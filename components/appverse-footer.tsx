@@ -73,10 +73,12 @@ export function AppverseFooter() {
       {/* Footer */}
       <footer className="border-t border-white/10 pb-20 md:pb-10 mt-16">
         <div className="container mx-auto px-4 py-10">
-          <div className="grid gap-8 md:grid-cols-[1.2fr_1fr_1fr]">
+          <div className="flex flex-col items-center gap-52 md:flex-row md:justify-center md:items-start">
             {/* Brand */}
             <div className="space-y-3">
-              <span className="text-xl font-semibold text-white">Webin</span>
+              <Link href="/" className="flex items-center gap-1.5">
+                <img src="/icons/wblogo.png" alt="Webin" className="h-8 w-24"/>
+              </Link>
               <p className="max-w-sm text-sm text-neutral-400">
                 We build websites that convert and manage socials that grow. Your brand, done right.
               </p>

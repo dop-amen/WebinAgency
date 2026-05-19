@@ -63,8 +63,7 @@ export function SiteHeader() {
           {/* Brand Logo */}
           
           <Link href="/" className="flex items-center gap-1.5">
-          <img src="/icons/favi.png" alt="Webin" className="h-6 w-8"/>
-            <span className="font-semibold tracking-wide text-white text-lg">Webin</span>
+          <img src="/icons/wblogo.png" alt="Webin" className="h-8 w-24"/>
           </Link>
 
           {/* Desktop Nav */}
@@ -81,7 +80,7 @@ export function SiteHeader() {
                     Services
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
-                    <ul className="grid w-[300px] gap-2 p-3 bg-gray-950/95 backdrop-blur-xl border border-gray-800 rounded-lg">
+                    <ul className="grid w-75 gap-2 p-3 bg-gray-950/95 backdrop-blur-xl border border-gray-800 rounded-lg">
                       {services.map((service) => (
                         <li key={service.label}>
                           <NavigationMenuLink asChild>
