@@ -76,7 +76,7 @@ export default function Page() {
         <SiteHeader />
         <Hero />
         <Features />
-        <LogoMarquee />
+        {/* <LogoMarquee /> */}
         <Pricing />
         <AppverseFooter />
       </main>

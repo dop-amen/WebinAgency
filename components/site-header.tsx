@@ -72,13 +72,12 @@ export function SiteHeader() {
               <NavigationMenuList>
                 <NavigationMenuItem>
                   <NavigationMenuTrigger
-                    className="bg-transparent text-white/90 hover:text-purple-300 data-[state=open]:text-purple-300
-                               hover:bg-transparent focus:bg-transparent
-                               data-[state=open]:bg-transparent data-[state=open]:hover:bg-transparent
-                               data-[active=true]:bg-transparent"
-                  >
-                    Services
-                  </NavigationMenuTrigger>
+  className="!bg-transparent text-white/90 hover:text-purple-300 focus:text-purple-300
+             data-[state=open]:text-purple-300 data-[state=open]:focus:text-purple-300
+             data-[active=true]:!bg-transparent"
+>
+  Services
+</NavigationMenuTrigger>
                   <NavigationMenuContent>
                     <ul className="grid w-75 gap-2 p-3 bg-gray-950/95 backdrop-blur-xl border border-gray-800 rounded-lg">
                       {services.map((service) => (
